@@ -150,3 +150,6 @@ fzf --fish | source
 
 # thefuck alias
 thefuck --alias | source
+
+# zoxide fish integration
+zoxide init fish | source
