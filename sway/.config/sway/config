@@ -46,7 +46,8 @@ input type:keyboard {
 
 ### Key bindings
 
-bindsym $mod+Shift+Return exec wezterm
+# Open a terminal
+bindsym $mod+Return exec $term
 
 # Kill focused window
 bindsym $mod+q kill
