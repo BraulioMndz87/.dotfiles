@@ -11,7 +11,7 @@ set $up k
 set $right l
 
 # Terminal emulator
-set $term alacritty
+set $term wezterm
 
 # Aplication runner
 set $menu rofi -show run
@@ -45,9 +45,6 @@ input type:keyboard {
 # Read `man 5 sway-input` for more information about this section.
 
 ### Key bindings
-
-# Start a terminal
-bindsym $mod+Return exec $term
 
 bindsym $mod+Shift+Return exec wezterm
 
