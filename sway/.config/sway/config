@@ -1,8 +1,11 @@
 ### Variables
-
 set $mod Mod4
 
 font pango:JetBrainsMono Nerd Font 14
+
+# Asign a workspace for some apps
+assign [app_id="librewolf"] workspace number 3
+assign [app_id="brave-origin"] workspace number 4
 
 # Home row direction keys, like vim
 set $left h
@@ -20,7 +23,6 @@ set $menu rofi -show run
 output * background ~/Wallpapers/field_of_tall_grass.jpg fill
 
 ### Idle configuration
-
 exec swayidle -w \
          timeout 300 'swaylock -f -c 000000' \
          timeout 600 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
@@ -66,6 +68,7 @@ bindsym $mod+Shift+c reload
 
 # Exit sway (logs you out of your Wayland session)
 bindsym $mod+Shift+e exec swaynag -t warning -m 'You pressed the exit shortcut. Do you really want to exit sway? This will end your Wayland session.' -B 'Yes, exit sway' 'swaymsg exit'
+
 #
 # Moving around:
 #
@@ -79,7 +82,6 @@ bindsym $mod+Left focus left
 bindsym $mod+Down focus down
 bindsym $mod+Up focus up
 bindsym $mod+Right focus right
-
 # Move the focused window with the same, but add Shift
 bindsym $mod+Shift+$left move left
 bindsym $mod+Shift+$down move down
@@ -213,8 +215,8 @@ default_border pixel 2
 default_floating_border pixel 2
 smart_borders on
 hide_edge_borders smart
-gaps outer 4
-gaps inner 4
+gaps outer 2
+gaps inner 2
 smart_gaps on
 
 # Gruvbox-material dark
