@@ -38,7 +38,8 @@ exec swayidle -w \
          }
 
 input type:keyboard {
-    xkb_layout "es"
+  xkb_layout us
+    xkb_options compose:caps
 }
 
 # You can also configure each device individually.
@@ -216,12 +217,13 @@ gaps outer 4
 gaps inner 4
 smart_gaps on
 
-
 # Gruvbox-material dark
 client.focused          #458588 #282828 #ebdbb2 #83a598 #458588
 client.unfocused        #3c3836 #1d2021 #928374 #3c3836 #3c3836
 client.focused_inactive #504945 #282828 #d5c4a1 #504945 #504945
 client.urgent           #cc241d #cc241d #ebdbb2 #cc241d #cc241d
 
-
 include /etc/sway/config.d/*
+
+# Start OpenRC GUI user services
+exec openrc -U gui

@@ -1,6 +1,3 @@
-## Source from conf.d before our fish config
-source /usr/share/cachyos-fish-config/conf.d/done.fish
-
 ## Set values
 
 # Format man pages
@@ -114,7 +111,7 @@ alias jctl="journalctl -p 3 -xb"
 alias rip="expac --timefmt='%Y-%m-%d %T' '%l\t%n %v' | sort | tail -200 | nl"
 
 # Shutdown PC
-alias shit="shutdown now"
+alias shit="sudo shutdown now"
 
 # FZF configuration
 # General fzf appearance and behavior
